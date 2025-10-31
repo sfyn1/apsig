@@ -2,10 +2,11 @@
 
 namespace App\Controllers;
 
-class Home extends BaseController
+class Dashboard extends BaseController
 {
-    public function index(): string
+    public function index()
     {
+        // Pastikan ini me-load view yang benar
         return view('dashboard_view');
     }
 }
